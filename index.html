@@ -92,14 +92,25 @@ Who thinks it is easy to value said geodata?
 **Wrap up**
 
 ---
+
+## Disclaimer
+
+ <!-- .slide:  style="text-align: left;" -->
+
+The propositions in this talk are meant to spark discussion. <!-- .element: class="fragment" -->
+
+They do not necessarily reflect PDOK's point of view. <!-- .element: class="fragment" -->
+
+---
 ## Intro
 
  <!-- .slide:  style="text-align: left;" -->
 
 **Parts:**
 - OGC API's development
-- Time and OGC API's
 - Standardisation
+- Current developments: AI & cloud-optimized formats
+- Time and OGC API's
 
 ---
 
@@ -174,6 +185,98 @@ FETCH NEXT {limit} ROWS ONLY;
 <!-- .slide: data-background="#1A1E4F" -->
 
 ![PDOK](images/pdok-logo-wit.svg)
+## Standardisation<!-- .element: style="color:white"-->
+
+  </script>
+</section>
+
+<section data-markdown data-transition="slide" data-background-transition="zoom" data-separator-vertical="--">
+  <textarea data-template>
+
+<img src="images/pdok-logo.svg" width="200" />
+
+Standardisation
+### Propositions
+--
+Geoservices should only serve geodata.
+--
+All clients that implement the specifications for an OGC API (Features) should be able to use an OGC API (Features).
+--
+Data should always be served as-is, the way it is modelled.
+---
+
+<img src="images/pdok-logo.svg" width="200" />
+
+Standardisation
+## PDOK Implementation
+
+--
+Standardisation
+## PDOK Implementation
+
+- Managing expectations
+- Standards show us the way
+- Clients are responsible for correct implementations
+- Open conversation through [Geoforum](https://geoforum.nl/t/input-van-afnemers-over-ogc-api-s-van-pdok-gevraagd-historie-en-geometrieen/9394)
+
+  </textarea>
+</section>
+
+<section data-markdown>
+  <script type="text/template">
+
+<!-- .slide: data-background="#1A1E4F" -->
+
+![PDOK](images/pdok-logo-wit.svg)
+## Current developments: AI & cloud-optimized formats <!-- .element: style="color:white"-->
+
+  </script>
+</section>
+
+<section data-markdown data-transition="slide" data-background-transition="zoom" data-separator-vertical="--">
+  <textarea data-template>
+
+<img src="images/pdok-logo.svg" width="200" />
+
+Current developments: AI & cloud-optimized formats
+### Propositions
+--
+A GeoParquet file doesn't need to be spatially sorted to be useful.
+--
+Overviews should always be baked into a COG, even if that inflates file size significantly.
+--
+GeoParquet will replace GeoPackage as the standard exchange format.
+--
+Cloud-optimized formats make OGC APIs redundant.
+--
+A cloud-optimized file without a STAC catalog on top is unfindable — and therefore worthless.
+--
+An OGC API should be designed for AI agents first, humans second.
+--
+An AI agent querying an OGC API should not have to follow the same rate limits as a human.
+--
+An LLM-generated CQL2 filter may run straight against a production API without human review.
+--
+In a few years, most OGC API traffic will come from AI agents, not humans.
+--
+Provenance (STAC lineage) matters less once AI can generate data indistinguishable from the real thing.
+
+---
+
+<img src="images/pdok-logo.svg" width="200" />
+
+Current developments: AI & cloud-optimized formats
+### PDOK Implementation
+
+  </textarea>
+</section>
+
+<section data-markdown>
+  <script type="text/template">
+
+<!-- .slide: data-background="#1A1E4F" -->
+
+![PDOK](images/pdok-logo-wit.svg)
 ## Time and OGC API's <!-- .element: style="color:white"-->
 
   </script>
@@ -210,49 +313,6 @@ Working with time in OGC APIs
 - Temporal collections where relevant, if provided.
 - Implement UTC.
 - Time travel via filters.
-
-  </textarea>
-</section>
-
-<section data-markdown>
-  <script type="text/template">
-
-<!-- .slide: data-background="#1A1E4F" -->
-
-![PDOK](images/pdok-logo-wit.svg)
-## Standardisation<!-- .element: style="color:white"-->
-
-  </script>
-</section>
-
-<section data-markdown data-transition="slide" data-background-transition="zoom" data-separator-vertical="--">
-  <textarea data-template>
-
-<img src="images/pdok-logo.svg" width="200" />
-
-Standardisation
-### Propositions
---
-Geoservices should only serve geodata.
---
-All clients that implement the specifications for an OGC API (Features) should be able to use an OGC API (Features).
---
-Data should always be served as-is, the way it is modelled.
----
-
-<img src="images/pdok-logo.svg" width="200" />
-
-Standardisation
-## PDOK Implementation
-
---
-Standardisation
-## PDOK Implementation
-
-- Managing expectations
-- Standards show us the way
-- Clients are responsible for correct implementations
-- Open conversation through [Geoforum](https://geoforum.nl/t/input-van-afnemers-over-ogc-api-s-van-pdok-gevraagd-historie-en-geometrieen/9394)
 
   </textarea>
 </section>
